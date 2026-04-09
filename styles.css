@@ -386,13 +386,32 @@ a:focus-visible {
    Promo Banner
    ============================================ */
 .promo-banner {
-    box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+    box-shadow: 0 0 0 0 rgba(58, 190, 241, 0);
     transition: all 0.3s ease;
+    animation: promoPulseGlow 3s ease-in-out infinite;
 }
 
 .promo-banner:hover {
-    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
     transform: translateY(-1px);
+    box-shadow: 0 4px 20px rgba(58, 190, 241, 0.15);
+}
+
+/* Soft glow pulse on the whole badge */
+@keyframes promoPulseGlow {
+    0%, 100% { box-shadow: 0 0 8px rgba(58, 190, 241, 0.05), 0 0 0 0 rgba(58, 190, 241, 0); }
+    50% { box-shadow: 0 0 16px rgba(58, 190, 241, 0.12), 0 0 0 4px rgba(58, 190, 241, 0.06); }
+}
+
+/* Shine sweep across the badge */
+.promo-shine {
+    background: linear-gradient(105deg, transparent 40%, rgba(58, 190, 241, 0.15) 45%, rgba(255,255,255,0.25) 50%, rgba(58, 190, 241, 0.15) 55%, transparent 60%);
+    background-size: 250% 100%;
+    animation: promoShineSweep 4s ease-in-out infinite;
+}
+
+@keyframes promoShineSweep {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
 }
 
 /* ============================================
