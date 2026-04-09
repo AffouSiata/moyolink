@@ -383,6 +383,19 @@ a:focus-visible {
 .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
 
 /* ============================================
+   Promo Banner
+   ============================================ */
+.promo-banner {
+    box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.promo-banner:hover {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    transform: translateY(-1px);
+}
+
+/* ============================================
    Responsive Utilities
    ============================================ */
 @media (max-width: 768px) {
